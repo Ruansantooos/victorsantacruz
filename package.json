@@ -1,0 +1,12 @@
+{
+  "name": "victor-santacruz-portfolio",
+  "version": "1.0.0",
+  "description": "Portfólio profissional — Victor Santa Cruz, Advogado",
+  "scripts": {
+    "dev": "npx serve . -p 8080",
+    "start": "npx serve . -p 8080"
+  },
+  "dependencies": {
+    "serve": "^14.2.4"
+  }
+}
